@@ -1,0 +1,85 @@
+{
+    "archive-id": "20261031",
+    "contest-id": 537,
+    "title": "Petrozavodsk Winter 2021 Day 9",
+    "update-time": "2026/11/27 20:51:41",
+    "teams": [
+        {
+            "name": "Tideology",
+            "rank": 1,
+            "solved": 7,
+            "penalty": 999,
+            "rating": 100.0
+        },
+        {
+            "name": "YajuKingFlag",
+            "rank": 2,
+            "solved": 7,
+            "penalty": 1054,
+            "rating": 95.68
+        },
+        {
+            "name": "revoNTUlet",
+            "rank": 3,
+            "solved": 6,
+            "penalty": 869,
+            "rating": 87.11
+        },
+        {
+            "name": "theseus_advantage",
+            "rank": 4,
+            "solved": 6,
+            "penalty": 1378,
+            "rating": 84.03
+        },
+        {
+            "name": "nobook",
+            "rank": 5,
+            "solved": 5,
+            "penalty": 1072,
+            "rating": 79.6
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 6,
+            "solved": 4,
+            "penalty": 495,
+            "rating": 73.46
+        },
+        {
+            "name": "boss_ez",
+            "rank": 7,
+            "solved": 4,
+            "penalty": 749,
+            "rating": 71.8
+        },
+        {
+            "name": "QwQ_AA",
+            "rank": 8,
+            "solved": 3,
+            "penalty": 519,
+            "rating": 68.66
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 9,
+            "solved": 2,
+            "penalty": 307,
+            "rating": 64.16
+        },
+        {
+            "name": "MangoToast",
+            "rank": 10,
+            "solved": 2,
+            "penalty": 338,
+            "rating": 63.77
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 11,
+            "solved": 2,
+            "penalty": 486,
+            "rating": 62.58
+        }
+    ]
+}

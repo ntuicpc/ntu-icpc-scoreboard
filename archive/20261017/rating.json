@@ -1,0 +1,85 @@
+{
+    "archive-id": "20261017",
+    "contest-id": 3762,
+    "title": "The 2026 ICPC Latin America Championship",
+    "update-time": "2026/11/27 20:51:41",
+    "teams": [
+        {
+            "name": "YajuKingFlag",
+            "rank": 1,
+            "solved": 10,
+            "penalty": 1130,
+            "rating": 100.0
+        },
+        {
+            "name": "theseus_advantage",
+            "rank": 2,
+            "solved": 10,
+            "penalty": 1218,
+            "rating": 95.56
+        },
+        {
+            "name": "Tideology",
+            "rank": 3,
+            "solved": 10,
+            "penalty": 1697,
+            "rating": 90.98
+        },
+        {
+            "name": "nobook",
+            "rank": 4,
+            "solved": 9,
+            "penalty": 906,
+            "rating": 86.11
+        },
+        {
+            "name": "revoNTUlet",
+            "rank": 5,
+            "solved": 9,
+            "penalty": 1361,
+            "rating": 83.23
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 6,
+            "solved": 9,
+            "penalty": 1716,
+            "rating": 81.46
+        },
+        {
+            "name": "QwQ_AA",
+            "rank": 7,
+            "solved": 7,
+            "penalty": 670,
+            "rating": 73.46
+        },
+        {
+            "name": "boss_ez",
+            "rank": 8,
+            "solved": 6,
+            "penalty": 1060,
+            "rating": 68.66
+        },
+        {
+            "name": "MangoToast",
+            "rank": 9,
+            "solved": 5,
+            "penalty": 512,
+            "rating": 64.16
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 10,
+            "solved": 5,
+            "penalty": 740,
+            "rating": 62.84
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 11,
+            "solved": 3,
+            "penalty": 269,
+            "rating": 56.04
+        }
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "archive-id": "20260912",
+    "contest-id": 2694,
+    "title": "The 2025 ICPC Northwestern Europe Regional Contest",
+    "update-time": "2026/11/27 20:51:41",
+    "teams": [
+        {
+            "name": "YajuKingFlag",
+            "rank": 1,
+            "solved": 12,
+            "penalty": 1080,
+            "rating": 100.0
+        },
+        {
+            "name": "theseus_advantage",
+            "rank": 2,
+            "solved": 12,
+            "penalty": 1115,
+            "rating": 95.8
+        },
+        {
+            "name": "nobook",
+            "rank": 3,
+            "solved": 11,
+            "penalty": 825,
+            "rating": 87.11
+        },
+        {
+            "name": "revoNTUlet",
+            "rank": 4,
+            "solved": 11,
+            "penalty": 1044,
+            "rating": 84.92
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 5,
+            "solved": 10,
+            "penalty": 920,
+            "rating": 79.6
+        },
+        {
+            "name": "Tideology",
+            "rank": 6,
+            "solved": 10,
+            "penalty": 996,
+            "rating": 78.2
+        },
+        {
+            "name": "boss_ez",
+            "rank": 7,
+            "solved": 10,
+            "penalty": 1285,
+            "rating": 77.11
+        },
+        {
+            "name": "QwQ_AA",
+            "rank": 8,
+            "solved": 9,
+            "penalty": 847,
+            "rating": 73.46
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 9,
+            "solved": 9,
+            "penalty": 1442,
+            "rating": 71.44
+        },
+        {
+            "name": "MangoToast",
+            "rank": 10,
+            "solved": 8,
+            "penalty": 1063,
+            "rating": 68.66
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 11,
+            "solved": 7,
+            "penalty": 853,
+            "rating": 64.16
+        }
+    ]
+}

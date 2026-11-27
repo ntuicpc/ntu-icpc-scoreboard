@@ -1,0 +1,20 @@
+{
+    "title": "Homework 4",
+    "note": "其中兩場補三題即可",
+    "deadline": "2026/11/27 23:59:59",
+    "ended": false,
+    "scoreboards": [
+        {
+            "title": "Contest 1",
+            "url": "https://qoj.ac/contest/3762"
+        },
+        {
+            "title": "Contest 2",
+            "url": "https://qoj.ac/contest/537"
+        },
+        {
+            "title": "Contest 3",
+            "url": "https://qoj.ac/contest/4540"
+        }
+    ]
+}

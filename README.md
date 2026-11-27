@@ -200,6 +200,15 @@ IDs, run:
 python tools/open-team-submissions.py <qoj_username> <problem_id_l> <problem_id_r>
 ```
 
+Alternatively, pass `--archive <archive_id>` instead of the ID range to open
+the submission pages for every problem of an archived contest. This works for
+QOJ archives and DOMjudge archives with `qoj-url`, using the IDs in the
+archive's `problem.json`:
+
+```bash
+python tools/open-team-submissions.py <qoj_username> --archive <archive_id>
+```
+
 Use `--dry-run` to list the URLs without opening browser tabs, or `--delay`
 to change the number of seconds between tabs.
 

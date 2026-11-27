@@ -1,0 +1,793 @@
+{
+    "problems": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+    ],
+    "teams": [
+        {
+            "rank": 1,
+            "name": "QwQ_AA",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "upsolved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "upsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 9,
+            "upsolved": 3,
+            "total-solved": 12,
+            "contest-rank": 8
+        },
+        {
+            "rank": 2,
+            "name": "Chromatic Trinity",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "upsolved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "upsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 9,
+            "upsolved": 3,
+            "total-solved": 12,
+            "contest-rank": 9
+        },
+        {
+            "rank": 3,
+            "name": "Leafy_Green",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "upsolved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "contest-solved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 10,
+            "upsolved": 2,
+            "total-solved": 12,
+            "contest-rank": 5
+        },
+        {
+            "rank": 4,
+            "name": "Tideology",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "upsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 10,
+            "upsolved": 2,
+            "total-solved": 12,
+            "contest-rank": 6
+        },
+        {
+            "rank": 5,
+            "name": "boss_ez",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "upsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 10,
+            "upsolved": 2,
+            "total-solved": 12,
+            "contest-rank": 7
+        },
+        {
+            "rank": 6,
+            "name": "nobook",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "contest-solved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 11,
+            "upsolved": 1,
+            "total-solved": 12,
+            "contest-rank": 3
+        },
+        {
+            "rank": 7,
+            "name": "revoNTUlet",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "contest-solved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "upsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 11,
+            "upsolved": 1,
+            "total-solved": 12,
+            "contest-rank": 4
+        },
+        {
+            "rank": 8,
+            "name": "YajuKingFlag",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "contest-solved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "contest-solved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 12,
+            "upsolved": 0,
+            "total-solved": 12,
+            "contest-rank": 1
+        },
+        {
+            "rank": 9,
+            "name": "theseus_advantage",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "contest-solved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "contest-solved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "contest-solved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "contest-solved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 12,
+            "upsolved": 0,
+            "total-solved": 12,
+            "contest-rank": 2
+        },
+        {
+            "rank": 10,
+            "name": "MangoToast",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "contest-solved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "upsolved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "upsolved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "upsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "unsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 8,
+            "upsolved": 3,
+            "total-solved": 11,
+            "contest-rank": 10
+        },
+        {
+            "rank": 11,
+            "name": "NotAfraidOfTroubleIs4",
+            "problems": {
+                "A": {
+                    "problem-id": 15629,
+                    "url": "https://qoj.ac/contest/2694/problem/15629",
+                    "status": "contest-solved"
+                },
+                "B": {
+                    "problem-id": 15630,
+                    "url": "https://qoj.ac/contest/2694/problem/15630",
+                    "status": "upsolved"
+                },
+                "C": {
+                    "problem-id": 15631,
+                    "url": "https://qoj.ac/contest/2694/problem/15631",
+                    "status": "upsolved"
+                },
+                "D": {
+                    "problem-id": 15632,
+                    "url": "https://qoj.ac/contest/2694/problem/15632",
+                    "status": "contest-solved"
+                },
+                "E": {
+                    "problem-id": 15633,
+                    "url": "https://qoj.ac/contest/2694/problem/15633",
+                    "status": "contest-solved"
+                },
+                "F": {
+                    "problem-id": 15634,
+                    "url": "https://qoj.ac/contest/2694/problem/15634",
+                    "status": "contest-solved"
+                },
+                "G": {
+                    "problem-id": 15635,
+                    "url": "https://qoj.ac/contest/2694/problem/15635",
+                    "status": "upsolved"
+                },
+                "H": {
+                    "problem-id": 15636,
+                    "url": "https://qoj.ac/contest/2694/problem/15636",
+                    "status": "unsolved"
+                },
+                "I": {
+                    "problem-id": 15637,
+                    "url": "https://qoj.ac/contest/2694/problem/15637",
+                    "status": "unsolved"
+                },
+                "J": {
+                    "problem-id": 15638,
+                    "url": "https://qoj.ac/contest/2694/problem/15638",
+                    "status": "contest-solved"
+                },
+                "K": {
+                    "problem-id": 15639,
+                    "url": "https://qoj.ac/contest/2694/problem/15639",
+                    "status": "contest-solved"
+                },
+                "L": {
+                    "problem-id": 15640,
+                    "url": "https://qoj.ac/contest/2694/problem/15640",
+                    "status": "contest-solved"
+                }
+            },
+            "contest-solved": 7,
+            "upsolved": 3,
+            "total-solved": 10,
+            "contest-rank": 11
+        }
+    ],
+    "update-time": "2026/11/27 21:20:26",
+    "contest-id": 2694,
+    "contest-url": "https://qoj.ac/contest/2694",
+    "contest-type": "qoj",
+    "title": "The 2025 ICPC Northwestern Europe Regional Contest - Upsolve"
+}

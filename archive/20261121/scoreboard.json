@@ -1,0 +1,755 @@
+{
+    "problems": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M"
+    ],
+    "teams": [
+        {
+            "rank": 1,
+            "name": "theseus_advantage",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:44"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:25"
+                },
+                "C": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:34"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "3:28"
+                },
+                "E": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:49"
+                },
+                "F": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:09"
+                },
+                "G": {
+                    "status": "first-solve",
+                    "wrong_attempts": 1,
+                    "time": "2:38"
+                },
+                "H": {
+                    "status": "accepted",
+                    "wrong_attempts": 5,
+                    "time": "4:13"
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:20"
+                },
+                "J": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "1:49"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:36"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:12"
+                },
+                "M": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "2:10"
+                }
+            },
+            "solved": 13,
+            "penalty": 1347
+        },
+        {
+            "rank": 2,
+            "name": "nobook",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:50"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:52"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:04"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "1:59"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:07"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:20"
+                },
+                "G": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "4:38"
+                },
+                "H": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "3:50"
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:29"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "4:02"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "3:09"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:11"
+                },
+                "M": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "2:36"
+                }
+            },
+            "solved": 13,
+            "penalty": 1647
+        },
+        {
+            "rank": 3,
+            "name": "YajuKingFlag",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:42"
+                },
+                "B": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:21"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:55"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 2,
+                    "time": "2:07"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:31"
+                },
+                "F": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:09"
+                },
+                "G": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "3:27"
+                },
+                "H": {
+                    "status": "attempted",
+                    "wrong_attempts": 2,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:30"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:18"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:05"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:12"
+                },
+                "M": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "3:06"
+                }
+            },
+            "solved": 12,
+            "penalty": 1083
+        },
+        {
+            "rank": 4,
+            "name": "Tideology",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:52"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:22"
+                },
+                "C": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:34"
+                },
+                "D": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "1:34"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "2:01"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:20"
+                },
+                "G": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "3:25"
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:28"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:45"
+                },
+                "K": {
+                    "status": "first-solve",
+                    "wrong_attempts": 1,
+                    "time": "1:13"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:21"
+                },
+                "M": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "3:02"
+                }
+            },
+            "solved": 12,
+            "penalty": 1097
+        },
+        {
+            "rank": 5,
+            "name": "revoNTUlet",
+            "problems": {
+                "A": {
+                    "status": "first-solve",
+                    "wrong_attempts": 1,
+                    "time": "0:36"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:01"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:56"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 2,
+                    "time": "2:55"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 3,
+                    "time": "1:27"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:41"
+                },
+                "G": {
+                    "status": "accepted",
+                    "wrong_attempts": 3,
+                    "time": "3:37"
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:08"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 2,
+                    "time": "2:01"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:13"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:26"
+                },
+                "M": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "2:29"
+                }
+            },
+            "solved": 12,
+            "penalty": 1350
+        },
+        {
+            "rank": 6,
+            "name": "boss_ez",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:53"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:25"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:58"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "3:21"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:31"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:10"
+                },
+                "G": {
+                    "status": "attempted",
+                    "wrong_attempts": 3,
+                    "time": null
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:32"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:49"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:37"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:16"
+                },
+                "M": {
+                    "status": "attempted",
+                    "wrong_attempts": 6,
+                    "time": null
+                }
+            },
+            "solved": 10,
+            "penalty": 792
+        },
+        {
+            "rank": 7,
+            "name": "NotAfraidOfTroubleIs4",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:35"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:53"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:00"
+                },
+                "D": {
+                    "status": "attempted",
+                    "wrong_attempts": 4,
+                    "time": null
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "2:29"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:21"
+                },
+                "G": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "1:03"
+                },
+                "J": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "4:25"
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "3:09"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:10"
+                },
+                "M": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                }
+            },
+            "solved": 9,
+            "penalty": 985
+        },
+        {
+            "rank": 8,
+            "name": "Leafy_Green",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:59"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "1:15"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:22"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "4:41"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:51"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:35"
+                },
+                "G": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:54"
+                },
+                "J": {
+                    "status": "attempted",
+                    "wrong_attempts": 1,
+                    "time": null
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "3:28"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:27"
+                },
+                "M": {
+                    "status": "attempted",
+                    "wrong_attempts": 2,
+                    "time": null
+                }
+            },
+            "solved": 9,
+            "penalty": 1112
+        },
+        {
+            "rank": 9,
+            "name": "MangoToast",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 2,
+                    "time": "2:16"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "1:35"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:46"
+                },
+                "D": {
+                    "status": "accepted",
+                    "wrong_attempts": 4,
+                    "time": "4:47"
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "2:22"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:20"
+                },
+                "G": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:50"
+                },
+                "J": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 2,
+                    "time": "3:30"
+                },
+                "L": {
+                    "status": "first-solve",
+                    "wrong_attempts": 0,
+                    "time": "0:09"
+                },
+                "M": {
+                    "status": "attempted",
+                    "wrong_attempts": 1,
+                    "time": null
+                }
+            },
+            "solved": 9,
+            "penalty": 1235
+        },
+        {
+            "rank": 10,
+            "name": "Chromatic Trinity",
+            "problems": {
+                "A": {
+                    "status": "accepted",
+                    "wrong_attempts": 4,
+                    "time": "4:29"
+                },
+                "B": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:26"
+                },
+                "C": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "1:40"
+                },
+                "D": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "E": {
+                    "status": "accepted",
+                    "wrong_attempts": 3,
+                    "time": "2:51"
+                },
+                "F": {
+                    "status": "accepted",
+                    "wrong_attempts": 1,
+                    "time": "0:19"
+                },
+                "G": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "H": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "I": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:50"
+                },
+                "J": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                },
+                "K": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "4:09"
+                },
+                "L": {
+                    "status": "accepted",
+                    "wrong_attempts": 0,
+                    "time": "0:22"
+                },
+                "M": {
+                    "status": "unattempted",
+                    "wrong_attempts": 0,
+                    "time": null
+                }
+            },
+            "solved": 8,
+            "penalty": 1126
+        }
+    ],
+    "update-time": "2026/11/27 20:26:40",
+    "contest-id": "",
+    "contest-url": "",
+    "contest-type": "domjudge",
+    "title": "German Collegiate Programming Contest 2026",
+    "qoj-url": "https://qoj.ac/contest/3957"
+}

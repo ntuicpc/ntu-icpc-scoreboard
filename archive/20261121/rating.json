@@ -1,0 +1,78 @@
+{
+    "archive-id": "20261121",
+    "contest-id": "",
+    "title": "German Collegiate Programming Contest 2026",
+    "update-time": "2026/11/27 20:58:49",
+    "teams": [
+        {
+            "name": "theseus_advantage",
+            "rank": 1,
+            "solved": 13,
+            "penalty": 1347,
+            "rating": 100.0
+        },
+        {
+            "name": "nobook",
+            "rank": 2,
+            "solved": 13,
+            "penalty": 1647,
+            "rating": 94.89
+        },
+        {
+            "name": "YajuKingFlag",
+            "rank": 3,
+            "solved": 12,
+            "penalty": 1083,
+            "rating": 87.11
+        },
+        {
+            "name": "Tideology",
+            "rank": 4,
+            "solved": 12,
+            "penalty": 1097,
+            "rating": 86.03
+        },
+        {
+            "name": "revoNTUlet",
+            "rank": 5,
+            "solved": 12,
+            "penalty": 1350,
+            "rating": 83.99
+        },
+        {
+            "name": "boss_ez",
+            "rank": 6,
+            "solved": 10,
+            "penalty": 792,
+            "rating": 73.46
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 7,
+            "solved": 9,
+            "penalty": 985,
+            "rating": 68.66
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 8,
+            "solved": 9,
+            "penalty": 1112,
+            "rating": 68.13
+        },
+        {
+            "name": "MangoToast",
+            "rank": 9,
+            "solved": 9,
+            "penalty": 1235,
+            "rating": 67.72
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 10,
+            "solved": 8,
+            "penalty": 1126,
+            "rating": 64.16
+        }
+    ]
+}

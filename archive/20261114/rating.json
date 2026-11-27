@@ -1,0 +1,64 @@
+{
+    "archive-id": "20261114",
+    "contest-id": 4614,
+    "title": "The 2025 ICPC Moscow Regional Contest",
+    "update-time": "2026/11/27 20:51:42",
+    "teams": [
+        {
+            "name": "revoNTUlet",
+            "rank": 1,
+            "solved": 9,
+            "penalty": 1117,
+            "rating": 100.0
+        },
+        {
+            "name": "YajuKingFlag",
+            "rank": 2,
+            "solved": 9,
+            "penalty": 1153,
+            "rating": 95.81
+        },
+        {
+            "name": "boss_ez",
+            "rank": 3,
+            "solved": 8,
+            "penalty": 1557,
+            "rating": 87.11
+        },
+        {
+            "name": "QwQ_AA",
+            "rank": 4,
+            "solved": 7,
+            "penalty": 945,
+            "rating": 80.6
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 5,
+            "solved": 6,
+            "penalty": 990,
+            "rating": 74.46
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 6,
+            "solved": 6,
+            "penalty": 1126,
+            "rating": 72.86
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 7,
+            "solved": 3,
+            "penalty": 437,
+            "rating": 59.97
+        },
+        {
+            "name": "MangoToast",
+            "rank": 8,
+            "solved": 2,
+            "penalty": 115,
+            "rating": 56.04
+        }
+    ]
+}

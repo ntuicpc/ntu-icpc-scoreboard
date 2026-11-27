@@ -1,0 +1,78 @@
+{
+    "archive-id": "20260905",
+    "contest-id": 1075,
+    "title": "The 2022 ICPC Northwestern Russia Regional Contest",
+    "update-time": "2026/11/27 20:51:41",
+    "teams": [
+        {
+            "name": "YajuKingFlag",
+            "rank": 1,
+            "solved": 13,
+            "penalty": 1378,
+            "rating": 100.0
+        },
+        {
+            "name": "theseus_advantage",
+            "rank": 2,
+            "solved": 12,
+            "penalty": 1384,
+            "rating": 90.11
+        },
+        {
+            "name": "revoNTUlet",
+            "rank": 3,
+            "solved": 10,
+            "penalty": 1123,
+            "rating": 76.46
+        },
+        {
+            "name": "nobook",
+            "rank": 4,
+            "solved": 9,
+            "penalty": 577,
+            "rating": 70.66
+        },
+        {
+            "name": "Leafy_Green",
+            "rank": 5,
+            "solved": 9,
+            "penalty": 777,
+            "rating": 68.47
+        },
+        {
+            "name": "QwQ_AA",
+            "rank": 6,
+            "solved": 9,
+            "penalty": 836,
+            "rating": 67.23
+        },
+        {
+            "name": "Tideology",
+            "rank": 7,
+            "solved": 9,
+            "penalty": 896,
+            "rating": 67.02
+        },
+        {
+            "name": "NotAfraidOfTroubleIs4",
+            "rank": 8,
+            "solved": 8,
+            "penalty": 705,
+            "rating": 64.16
+        },
+        {
+            "name": "MangoToast",
+            "rank": 9,
+            "solved": 8,
+            "penalty": 773,
+            "rating": 63.78
+        },
+        {
+            "name": "Chromatic Trinity",
+            "rank": 10,
+            "solved": 6,
+            "penalty": 645,
+            "rating": 56.04
+        }
+    ]
+}
