@@ -3,7 +3,9 @@
 
 <head>
     <meta charset="utf-8">
+    {% if not enable_replay %}
     <meta http-equiv="refresh" content="30">
+    {% endif %}
 
     <title>Scoreboard</title>
 
@@ -174,6 +176,27 @@
             vertical-align: -2px;
         }
 
+        .replay {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 0 auto 18px;
+            max-width: 720px;
+        }
+
+        .replay input[type="range"] {
+            flex: 1;
+        }
+
+        .replay-time {
+            min-width: 120px;
+            font-family: monospace;
+            font-size: 15px;
+            font-weight: bold;
+            text-align: right;
+        }
+
         .home-link {
             position: fixed;
             top: 16px;
@@ -237,6 +260,14 @@
     </span>
 </div>
 
+{% if enable_replay %}
+<div class="replay">
+    <label for="replay-slider">Time</label>
+    <input type="range" id="replay-slider" min="0" max="300" step="1" value="300">
+    <span class="replay-time" id="replay-time"></span>
+</div>
+{% endif %}
+
 <table class="scoreboard">
 
     <thead>
@@ -266,7 +297,7 @@
 
     {% for team in teams %}
 
-        <tr>
+        <tr data-team-index="{{ loop.index0 }}">
 
             <td class="rank{% if team.rank == 1 %} rank-first{% elif team.rank == 2 %} rank-second{% elif team.rank == 3 %} rank-third{% endif %}">
                 {{ team.rank }}
@@ -348,6 +379,141 @@
     </tbody>
 
 </table>
+
+{% if enable_replay %}
+<script>
+(function () {
+    const problems = {{ problems|tojson }};
+    const teams = {{ teams|tojson }};
+    const slider = document.getElementById("replay-slider");
+    const timeLabel = document.getElementById("replay-time");
+    const tbody = document.querySelector(".scoreboard tbody");
+    const SOLVED = new Set(["accepted", "first-solve"]);
+
+    function toMinutes(value) {
+        const [h, m] = value.split(":").map(Number);
+        return h * 60 + m;
+    }
+
+    function formatMinutes(value) {
+        const h = Math.floor(value / 60);
+        const m = value % 60;
+        return String(h).padStart(2, "0") + ":" + String(m).padStart(2, "0");
+    }
+
+    // Remember each row's original cells so the end of the contest
+    // looks exactly like the server-rendered scoreboard.
+    let maxTime = 0;
+    const rows = Array.from(tbody.querySelectorAll("tr")).map((tr) => {
+        const index = Number(tr.dataset.teamIndex);
+        const team = teams[index];
+        const cells = Array.from(tr.children);
+        const problemCells = cells.slice(2, 2 + problems.length);
+        problems.forEach((problem) => {
+            const result = team.problems[problem];
+            if (SOLVED.has(result.status) && result.time) {
+                maxTime = Math.max(maxTime, toMinutes(result.time));
+            }
+        });
+        return {
+            tr,
+            index,
+            team,
+            rankCell: cells[0],
+            problemCells,
+            solvedCell: cells[2 + problems.length],
+            penaltyCell: cells[3 + problems.length],
+            dirtCell: cells[4 + problems.length],
+            original: cells.map((cell) => ({
+                className: cell.className,
+                html: cell.innerHTML,
+            })),
+        };
+    });
+
+    // Contest length is not stored, so round the last AC up to a whole hour.
+    const duration = Math.max(60, Math.ceil(maxTime / 60) * 60);
+    slider.max = duration;
+    slider.value = duration;
+
+    function restoreOriginal() {
+        rows.sort((a, b) => a.index - b.index);
+        rows.forEach((row) => {
+            Array.from(row.tr.children).forEach((cell, i) => {
+                cell.className = row.original[i].className;
+                cell.innerHTML = row.original[i].html;
+            });
+            tbody.appendChild(row.tr);
+        });
+    }
+
+    function showAt(t) {
+        rows.forEach((row) => {
+            let solved = 0;
+            let penalty = 0;
+            let wrong = 0;
+            problems.forEach((problem, i) => {
+                const result = row.team.problems[problem];
+                const cell = row.problemCells[i];
+                const solveTime = SOLVED.has(result.status) && result.time
+                    ? toMinutes(result.time)
+                    : null;
+                if (solveTime !== null && solveTime <= t) {
+                    // The original cell already shows "+n" and the time.
+                    cell.className = row.original[2 + i].className;
+                    cell.innerHTML = row.original[2 + i].html;
+                    solved += 1;
+                    penalty += solveTime + 20 * result.wrong_attempts;
+                    wrong += result.wrong_attempts;
+                } else {
+                    // Submission times before the AC are unknown, so hide it.
+                    cell.className = "unattempted";
+                    cell.innerHTML = '<div class="result">-</div>';
+                }
+            });
+            row.solved = solved;
+            row.penalty = penalty;
+            row.solvedCell.textContent = solved;
+            row.penaltyCell.textContent = penalty;
+            row.dirtCell.textContent = solved
+                ? Math.floor(100 * wrong / (wrong + solved) + 0.5) + "%"
+                : "-";
+        });
+
+        rows.sort((a, b) =>
+            b.solved - a.solved || a.penalty - b.penalty || a.index - b.index
+        );
+        let rank = 0;
+        rows.forEach((row, i) => {
+            const prev = rows[i - 1];
+            if (!prev || prev.solved !== row.solved || prev.penalty !== row.penalty) {
+                rank = i + 1;
+            }
+            let className = "rank";
+            if (rank === 1) className += " rank-first";
+            else if (rank === 2) className += " rank-second";
+            else if (rank === 3) className += " rank-third";
+            row.rankCell.className = className;
+            row.rankCell.textContent = rank;
+            tbody.appendChild(row.tr);
+        });
+    }
+
+    function update() {
+        const t = Number(slider.value);
+        timeLabel.textContent = formatMinutes(t) + " / " + formatMinutes(duration);
+        if (t >= duration) {
+            restoreOriginal();
+        } else {
+            showAt(t);
+        }
+    }
+
+    slider.addEventListener("input", update);
+    update();
+})();
+</script>
+{% endif %}
 
 </body>
 </html>

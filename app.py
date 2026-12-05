@@ -67,7 +67,11 @@ def add_dirt_percent(teams):
 
 
 def render_scoreboard(
-    html, scoreboard_path, include_dirt=False, show_unofficial=False
+    html,
+    scoreboard_path,
+    include_dirt=False,
+    show_unofficial=False,
+    enable_replay=False,
 ):
     try:
         with scoreboard_path.open("r", encoding="utf-8") as f:
@@ -98,6 +102,7 @@ def render_scoreboard(
         contest_url=contest_url,
         problem_map=problem_map,
         show_unofficial=show_unofficial,
+        enable_replay=enable_replay,
     )
 
 
@@ -409,7 +414,10 @@ def archived_scoreboard(archive_name):
         PROJECT_DIR / "archive" / archive_name / "scoreboard.json"
     )
     return render_scoreboard(
-        scoreboard_html, scoreboard_path, include_dirt=True
+        scoreboard_html,
+        scoreboard_path,
+        include_dirt=True,
+        enable_replay=True,
     )
 
 
